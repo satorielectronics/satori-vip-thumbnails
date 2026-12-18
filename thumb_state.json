@@ -2,5 +2,5 @@
   "note": "Rate-limit state for the auto-thumbnail task. Times are UTC ISO 8601.",
   "last_429": "2026-12-14T08:34:58Z",
   "consecutive_429s": 0,
-  "last_success": "2026-12-17T00:34:21Z"
+  "last_success": "2026-12-18T04:34:37Z"
 }
